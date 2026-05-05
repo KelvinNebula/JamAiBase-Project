@@ -1,0 +1,11 @@
+.env
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Ignore large/private files
+dataset/raw/
+dataset/**/raw/
+
+# Keep sample dataset content only when needed
+# !dataset/sample/

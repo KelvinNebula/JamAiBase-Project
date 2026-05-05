@@ -1,0 +1,14 @@
+{
+  "acoustic_guard": {
+    "input_text": "Compressor line 2 shows rising vibration and overheating trend.",
+    "sample_filename": "machine_reading.wav"
+  },
+  "talentstream": {
+    "input_text": "Target role: Data Analyst, 3-5 years experience, SQL + BI required.",
+    "sample_filename": "resume_candidate_a.pdf"
+  },
+  "smartledger": {
+    "input_text": "Q1 expense receipts for internal audit check.",
+    "sample_filename": "receipt_batch_01.pdf"
+  }
+}
