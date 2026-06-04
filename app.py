@@ -5,7 +5,7 @@ from __future__ import annotations
 import streamlit as st
 
 from components.sidebar import render_sidebar
-from pages import acoustic_guard, smartledger, talentstream
+from app_pages import acoustic_guard, smartledger, talentstream
 from services.jamai_client import JamAIClient
 
 st.set_page_config(page_title="JamAI Multi-Project Auditors", layout="wide")

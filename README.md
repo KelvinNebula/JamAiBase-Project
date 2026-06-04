@@ -17,7 +17,7 @@ Each project has its own action-table outputs and can map output columns to diff
 - `config/projects.py`: all project/action-table definitions
 - `services/jamai_client.py`: JamAI API client wrapper
 - `components/`: reusable sidebar and action-table UI
-- `pages/`: page renderer per auditor
+- `app_pages/`: page renderer per auditor
 - `tests/`: smoke tests for config/client
 
 ## Setup

@@ -214,9 +214,11 @@ class JamAIClient:
             if output_col not in aggregated:
                 continue
             choices = event.get("choices") or []
-            if not choices:
+            if not choices or not isinstance(choices[0], dict):
                 continue
             delta = choices[0].get("delta", {})
+            if not isinstance(delta, dict):
+                continue
             content = delta.get("content")
             if content:
                 aggregated[output_col].append(content)
